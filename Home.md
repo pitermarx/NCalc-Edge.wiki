@@ -9,10 +9,10 @@ For additional information on the technique we used to create this framework ple
 
 For documentation here is the table of content:
 * [description](https://github.com/pitermarx/NCalc-Edge/wiki/Description): overall concepts, usage and extensibility points
-* operators : available standard operators and structures
-* values : authorized values like types, functions, ...
-* functions : list of already implemented functions
-* parameters : on how to use parameters expressions
+* [operators](https://github.com/pitermarx/NCalc-Edge/wiki/Operators): available standard operators and structures
+* [values](https://github.com/pitermarx/NCalc-Edge/wiki/Values) : authorized values like types, functions, ...
+* [functions](https://github.com/pitermarx/NCalc-Edge/wiki/Functions) : list of already implemented functions
+* [parameters](https://github.com/pitermarx/NCalc-Edge/wiki/Parameters) : on how to use parameters expressions
 
 ## Functionnalities
 
