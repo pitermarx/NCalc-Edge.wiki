@@ -65,4 +65,7 @@ values
 ```
 
 #### Note:
-From [v1.4.3](https://github.com/pitermarx/NCalc-Edge/wiki/Changelog), operations between decimal and floating point numbers convert the floating point number to a decimal. This may lead to a loss of precision ( Convert.ToDecimal(10e-30) == 0)
+From [v1.4.3](https://github.com/pitermarx/NCalc-Edge/wiki/Changelog), operations between decimal and floating point numbers convert the floating point number to a decimal. This may lead to a loss of precision as 
+```cs
+Convert.ToDecimal(10e-30) == 0
+```
