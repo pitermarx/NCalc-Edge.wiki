@@ -1,7 +1,7 @@
 - 1.4.3
   - [Allow arithmetic between single/double and decimal values.](https://github.com/pitermarx/NCalc-Edge/pull/8)
     - Converts the floating point number to a decimal
-    - This was alredy the behaviour for add operations. It was inconsistent with other operations and was fixed (-, /, *)
+    - This was alredy the behaviour for add operations. It was inconsistent with other operations and was fixed (-, /,% , *)
 - 1.4.2
   - [Add support to ignore parameter case.](https://github.com/pitermarx/NCalc-Edge/pull/7)
 - 1.4.1
