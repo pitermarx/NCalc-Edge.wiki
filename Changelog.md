@@ -1,3 +1,7 @@
+- 1.5.0
+  - [Added feature that allows null parameter](https://github.com/pitermarx/NCalc-Edge/pull/16)
+- 1.4.4 
+  - Removed TRACE constant from release build
 - 1.4.3
   - [Allow arithmetic between single/double and decimal values.](https://github.com/pitermarx/NCalc-Edge/pull/8)
     - Converts the floating point number to a decimal
