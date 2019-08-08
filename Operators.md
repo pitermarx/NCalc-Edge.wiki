@@ -2,11 +2,10 @@ Expressions can be combined using operators. Each operator as a precedence prior
 
 1. primary
 2. unary
-3. power
-4. multiplicative
-5. additive
-6. relational
-7. logical
+3. multiplicative
+4. additive
+5. relational
+6. logical
 
 ### Logical
 
